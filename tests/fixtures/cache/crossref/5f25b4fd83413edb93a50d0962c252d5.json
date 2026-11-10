@@ -1,0 +1,14 @@
+{
+ "service": "crossref",
+ "method": "doi",
+ "query": "10.1038/nature14539",
+ "response": {
+  "source": "crossref",
+  "doi": "10.1038/nature14539",
+  "title": "Deep learning",
+  "first_author": "LeCun",
+  "years": [
+   2015
+  ]
+ }
+}

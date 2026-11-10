@@ -1,0 +1,14 @@
+{
+ "service": "crossref",
+ "method": "doi",
+ "query": "10.1038/nature16961",
+ "response": {
+  "source": "crossref",
+  "doi": "10.1038/nature16961",
+  "title": "Mastering the game of Go with deep neural networks and tree search",
+  "first_author": "Silver",
+  "years": [
+   2016
+  ]
+ }
+}

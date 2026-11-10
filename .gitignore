@@ -2,15 +2,17 @@
 .env*
 !.env.example
 
-# Dependencies
-node_modules/
-
-# Build output
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
 dist/
 build/
-.next/
-out/
-coverage/
+
+# claimguard output (default report path)
+claimguard-refs.json
 
 # OS and editor files
 .DS_Store

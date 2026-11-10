@@ -1,0 +1,16 @@
+{
+ "service": "openalex",
+ "method": "search",
+ "query": "Quantum coherence in zebrafish Mauthner cells predicts escape latency",
+ "response": [
+  {
+   "source": "openalex",
+   "doi": "10.1002/anse.70135",
+   "title": "Real‐Time Neurochemical Sensing in Zebrafish: Electrochemical and Fluorescent Approaches",
+   "first_author": "Piyanka Hettiarachchi",
+   "years": [
+    2026
+   ]
+  }
+ ]
+}

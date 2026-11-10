@@ -1,0 +1,52 @@
+{
+ "service": "crossref",
+ "method": "search",
+ "query": "Quantum coherence in zebrafish Mauthner cells predicts escape latency",
+ "response": [
+  {
+   "source": "crossref",
+   "doi": "10.1101/2021.08.19.456957",
+   "title": "Audiovisual integration in the Mauthner cell enhances escape probability and reduces response latency",
+   "first_author": "Martorell",
+   "years": [
+    2021
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.3791/50551",
+   "title": "Patch Clamp Recordings from Embryonic Zebrafish Mauthner Cells",
+   "first_author": "Roy",
+   "years": [
+    2013
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.3791/50551-v",
+   "title": "Patch Clamp Recordings from Embryonic Zebrafish Mauthner Cells",
+   "first_author": "Roy",
+   "years": [
+    2013
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.3389/conf.fnbeh.2012.27.00265",
+   "title": "GABAergic inputs and its development on the zebrafish Mauthner cells",
+   "first_author": "Kohei",
+   "years": [
+    2012
+   ]
+  },
+  {
+   "source": "crossref",
+   "doi": "10.1097/wnr.0000000000000258",
+   "title": "Multiple types of GABAA responses identified from zebrafish Mauthner cells",
+   "first_author": "Roy",
+   "years": [
+    2014
+   ]
+  }
+ ]
+}
