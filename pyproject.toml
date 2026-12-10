@@ -14,7 +14,7 @@ requires-python = ">=3.12"
 dependencies = [
     # Crossref/OpenAlex clients and title/name matching. claimguard calls a few of its
     # module-level functions and client methods, so stay within the tested major version.
-    "academic-refchecker>=3.1.11,<4",
+    "academic-refchecker>=3.1.15,<4",
     "pybtex>=0.24",
     "latexcodec>=3.0",
 ]
