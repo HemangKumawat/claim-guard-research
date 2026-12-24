@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Claim Guard for Research: Local Pre-Submission Reference Checker for Scientific Manuscripts"
+message: "If you use Claim Guard for Research, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Kumawat"
+    given-names: "Hemang"
+    orcid: "https://orcid.org/0009-0009-0546-6743"
+version: "0.1.0"
+license: "MIT"
+repository-code: "https://github.com/HemangKumawat/claim-guard-research"
+keywords:
+  - "citation verification"
+  - "scientific literature"
+  - "Crossref"
+  - "OpenAlex"
+  - "reproducible research"
